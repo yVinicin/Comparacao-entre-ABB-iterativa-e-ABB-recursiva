@@ -1,0 +1,3 @@
+n;metodo;comparacoes_construcao;tempo_construcao_ms;comparacoes_consulta;tempo_consulta_ms;encontrados
+75000;recursiva;2461894;13.7866;2611894;11.1217;75000
+75000;iterativa;2461894;12.1326;2611894;12.4509;75000
